@@ -48,7 +48,6 @@ def fetch_trending_repos(duration='month', limit=10):
 
 
 class GitHubTrendingAPI(cmd.Cmd):
-    intro = 'Welcome to the turtle shell.   Type help or ? to list commands.\n'
     prompt = 'trending-repos '
     file = None
 
